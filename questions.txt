@@ -1,0 +1,22 @@
+Which is not a primitive data type?
+1. int
+2. float
+3. String
+4. boolean
+ANS:2%3BWhich keyword is used for inheritance?
+1. implements
+2. extends
+3. inherits
+4. super
+ANS:2%3BEntry point of Java program?
+1. start()
+2. main()
+3. run()
+4. init()
+ANS:2
+Which datatype is Used for decimal value?
+1. int
+2. float
+3. boolean
+4. char
+ANS:2%3B
